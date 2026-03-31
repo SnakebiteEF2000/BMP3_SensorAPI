@@ -315,14 +315,14 @@ extern "C" {
 /**\name Temperature range values in integer and float */
 #define BMP3_MIN_TEMP_INT                       INT64_C(-4000)
 #define BMP3_MAX_TEMP_INT                       INT64_C(8500)
-#define BMP3_MIN_TEMP_DOUBLE                    -40.0f
-#define BMP3_MAX_TEMP_DOUBLE                    85.0f
+#define BMP3_MIN_TEMP_DOUBLE                    -40.0
+#define BMP3_MAX_TEMP_DOUBLE                    85.0
 
 /**\name Pressure range values in integer and float */
 #define BMP3_MIN_PRES_INT                       UINT64_C(3000000)
 #define BMP3_MAX_PRES_INT                       UINT64_C(12500000)
-#define BMP3_MIN_PRES_DOUBLE                    30000.0f
-#define BMP3_MAX_PRES_DOUBLE                    125000.0f
+#define BMP3_MIN_PRES_DOUBLE                    30000.0
+#define BMP3_MAX_PRES_DOUBLE                    125000.0
 
 /**\name Macros for bit masking */
 #define BMP3_ERR_FATAL_MSK                      UINT8_C(0x01)

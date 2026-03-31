@@ -158,7 +158,7 @@ static int8_t compensate_pressure(double *pressure,
  * @return Output of power function.
  * @retval Calculated power function output in float.
  */
-static float pow_bmp3(double base, uint8_t power);
+static double pow_bmp3(double base, uint8_t power);
 
 #else
 
@@ -2524,13 +2524,13 @@ static int8_t compensate_pressure(double *pressure,
  * @brief This internal API is used to calculate the power functionality for
  *  floating point values.
  */
-static float pow_bmp3(double base, uint8_t power)
+static double pow_bmp3(double base, uint8_t power)
 {
-    float pow_output = 1;
+    double pow_output = 1.0;
 
     while (power != 0)
     {
-        pow_output = (float) base * pow_output;
+        pow_output = base * pow_output;
         power--;
     }
 
